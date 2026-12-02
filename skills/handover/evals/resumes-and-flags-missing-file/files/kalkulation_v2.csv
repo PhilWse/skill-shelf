@@ -1,0 +1,7 @@
+position;scale_L;wert_eur;einheit
+anlagenkosten;50;1200000;EUR
+anlagenkosten;500;4777000;EUR
+herstellkosten_pro_dosis;50;412;EUR
+herstellkosten_pro_dosis;500;118;EUR
+anteil_medienkosten;500;0,41;-
+medienkosten_pro_charge;500;23800;EUR

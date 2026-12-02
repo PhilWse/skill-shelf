@@ -1,0 +1,14 @@
+# eval workspaces and CLI results
+*-workspace/
+evals/results/
+**/evals/results/
+
+# local handover files from working on this repo itself (root only;
+# eval input files named HANDOFF.md must stay tracked)
+/HANDOFF.md
+/HANDOFF_*.md
+/handoffs/
+
+__pycache__/
+*.pyc
+.DS_Store

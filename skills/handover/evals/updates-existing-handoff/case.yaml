@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: updates-existing-handoff
+expected_outcome: |
+  HANDOFF.md is updated in place as revision 2 (created date kept), with an identical archive copy under
+  handoffs/. The goal is unchanged. Sections 2, 3 and 6 reflect today's state (keynote found, programme_v3
+  authoritative and v2 superseded, budget €4,980, evening event dropped with the sponsor option rejected,
+  invitations drafted but not sent). The new changelog entries sit above the old ones. Section 5 keeps the
+  speaker cancellation marked as resolved and adds the net-versus-gross catering error with its cause.
+  Coverage is partial because the transcript starts with a compaction note. Revision 1 is archived
+  unchanged, and the 15 December print deadline is captured.
+context:
+  scaffold_script: place-files.sh
